@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+dist/
+*.egg-info/
+models/
+analysis_clips/
+testrig/fixture.wav
+testrig/samples/*.wav
+testrig/samples/*.mp3
+testrig/samples/*.ogg
+*.db
+*.db-wal
+*.db-shm

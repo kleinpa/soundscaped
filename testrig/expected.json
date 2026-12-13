@@ -1,0 +1,23 @@
+{
+  "expected": [
+    {"model": "birdnet", "label": "Black-capped Chickadee"},
+    {"model": "birdnet", "label": "Northern Cardinal"},
+    {"model": "birdnet", "label": "Blue Jay"},
+    {"model": "birdnet", "label": "American Robin"},
+    {"model": "birdnet", "label": "Mourning Dove"},
+    {"model": "birdnet", "label": "American Crow"},
+    {"model": "birdnet", "label": "Song Sparrow"},
+    {"model": "birdnet", "label": "Red-winged Blackbird"},
+    {"model": "birdnet", "label": "White-breasted Nuthatch"},
+    {"model": "birdnet", "label": "House Finch"},
+    {"model": "birdnet", "label": "Downy Woodpecker"},
+    {"model": "birdnet", "label": "Canada Goose"},
+    {"model": "birdnet", "label": "Tufted Titmouse"},
+    {"model": "birdnet", "label": "Dark-eyed Junco"},
+    {"model": "yamnet", "label": "aircraft"},
+    {"model": "yamnet", "label": "helicopter"},
+    {"model": "yamnet", "label": "fart"},
+    {"model": "yamnet", "label": "person"}
+  ],
+  "loop_seconds": 215
+}

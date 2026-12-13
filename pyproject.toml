@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "soundscaped"
+version = "0.1.0"
+description = "Headless audio classification daemon with episode grouping and HTTP JSON API"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "numpy>=1.26",
+    "soxr>=0.5",
+    "prometheus-client>=0.20",
+    "ai-edge-litert>=1.0.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+soundscaped = "soundscaped.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/soundscaped"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

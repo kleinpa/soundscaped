@@ -1,0 +1,12 @@
+# IMPORTANT: Must use block/local storage (e.g., local-path, Longhorn, EBS, GCE PD).
+# Do NOT use NFS — SQLite WAL mode requires POSIX shared-memory locking.
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: soundscaped-data
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 5Gi
